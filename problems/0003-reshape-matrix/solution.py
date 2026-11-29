@@ -8,9 +8,7 @@ def reshape_matrix(a, new_shape) -> torch.Tensor:
     if the number of elements does not match.
     """
     # Your implementation here
-    a_t = torch.as_tensor(a)
-    try:
-        return torch.reshape(a_t, new_shape)
-
-    except RuntimeError:
+    try: 
+        return torch.reshape(a, new_shape)
+    except: 
         return torch.tensor([])
