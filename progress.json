@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:07:39.906Z",
+  "generated_at": "2026-11-29T12:08:58.959Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -49,9 +49,9 @@
       "url": "https://www.deep-ml.com/problems/4",
       "path": "problems/0004-calculate-mean-by-row-or-column",
       "first_solved_at": "2026-11-24T11:19:58.513Z",
-      "last_pushed_at": "2026-11-25T08:00:29.060Z",
+      "last_pushed_at": "2026-11-29T12:08:58.152Z",
       "language": "python",
-      "lines": 19
+      "lines": 15
     },
     "problem:5": {
       "kind": "problem",
