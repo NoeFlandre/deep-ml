@@ -10,17 +10,19 @@ def inverse_2x2(matrix) -> torch.Tensor | None:
     Returns:
         A 2x2 tensor containing the inverse, or None if the matrix is singular
     """
-    m = torch.as_tensor(matrix, dtype=torch.float)
-    # Your code here
-    
-    det = m[0,0]*m[1,1] - m[0,1]*m[1,0]
+    m = torch.as_tensor(matrix, dtype=torch.float32)
+
+    a = m[0,0]
+    b = m[0,1]
+    c = m[1,0]
+    d = m[1,1]
+
+    det = a*d - b*c
 
     if det == 0:
         return None
 
-    return (
-        torch.tensor([
-            [m[1,1], -m[0,1]],
-            [-m[1,0], m[0,0]]
-            ])
-    ) / det
+    return torch.tensor([
+        [d, -b],
+        [-c, a]
+    ]) / det
