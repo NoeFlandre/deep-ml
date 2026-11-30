@@ -7,6 +7,6 @@ def scalar_multiply(matrix, scalar) -> torch.Tensor:
     Returns a 2D tensor of the same shape.
     """
     # Convert input to tensor
-    m_t = torch.as_tensor(matrix, dtype=torch.float)
-    # Your implementation here
-    return torch.mul(m_t, scalar)
+    matrix = torch.as_tensor(matrix, dtype=torch.float32)
+
+    return torch.mul(matrix, scalar)
