@@ -10,6 +10,5 @@ def transpose_matrix(a) -> torch.Tensor:
     Returns:
         A transposed torch.Tensor
     """
-    a_t = torch.as_tensor(a)
-    # Your code here
-    return a_t.T
+    a = torch.as_tensor(a, dtype=torch.float32)
+    return a.T
