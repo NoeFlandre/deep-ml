@@ -8,7 +8,11 @@ def reshape_matrix(a, new_shape) -> torch.Tensor:
     if the number of elements does not match.
     """
     # Your implementation here
+    
+    a = torch.as_tensor(a, dtype=torch.float32)
+
     try: 
         return torch.reshape(a, new_shape)
+
     except: 
         return torch.tensor([])
