@@ -7,7 +7,8 @@ def matrix_dot_vector(a, b) -> torch.Tensor:
     Returns a 1-D tensor of length m, or tensor(-1) if dimensions mismatch.
     """
     # Your implementation here
-    try: 
+    try:
         return torch.matmul(a,b)
-    except RuntimeError:
+    
+    except:
         return torch.tensor(-1)
