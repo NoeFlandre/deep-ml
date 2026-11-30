@@ -6,9 +6,10 @@ def calculate_matrix_mean(matrix, mode: str) -> torch.Tensor:
     Inputs can be Python lists, NumPy arrays, or torch Tensors.
     Returns a 1-D tensor of means or raises ValueError on invalid mode.
     """
-    a_t = torch.as_tensor(matrix, dtype=torch.float)
-    # Your implementation here
+    matrix = torch.as_tensor(matrix, dtype=torch.float32)
+
     if mode == "row":
-        return torch.mean(a_t, dim=1)
+        return torch.mean(matrix, dim=1)
+
     if mode == "column":
-        return torch.mean(a_t, dim=0)
+        return torch.mean(matrix, dim=0)
