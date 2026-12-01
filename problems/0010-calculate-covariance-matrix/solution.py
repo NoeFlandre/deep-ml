@@ -7,8 +7,9 @@ def calculate_covariance_matrix(vectors) -> torch.Tensor:
     Returns a tensor of shape (n_features, n_features).
     """
     vectors = torch.as_tensor(vectors, dtype=torch.float32)
-    N = vectors.shape[1]
+
+    n = vectors.shape[1]
+
     centered = vectors - vectors.mean(dim=1, keepdim=True)
-    return centered @ centered.T / (N-1)
 
-
+    return centered @ centered.T / (n-1)
